@@ -6,7 +6,7 @@ Ingredients and instructions stay together in cooking order. The original ivory 
 
 ## Build, check, and preview
 
-Requires Python 3.10+; Node 20+ is used for the interaction tests and optional screenshot tool. Building and testing the website requires no package installation.
+Use Python 3.15 (or 3.14) and Node.js 24 LTS for the website build and interaction tests. Building and testing the static website requires no package installation.
 
 ```sh
 python3 scripts/build.py
@@ -23,7 +23,7 @@ For hosting at the domain root instead, pass `--base-path /` to both build and v
 
 [`images/homepage-card.png`](images/homepage-card.png) is an actual homepage screenshot used by the [central project directory](https://rharriszzz.github.io/). Refresh it whenever the homepage recipe list or layout changes.
 
-To regenerate it from this checkout (Python 3.10+ and Node 20+):
+To regenerate it from this checkout (Python 3.15 or 3.14, and Node.js 24 LTS):
 
 ```sh
 npm ci
